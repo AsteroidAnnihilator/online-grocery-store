@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body onload="loadAdmin()">
+<body onload="checkAdmin()">
+
+<div class="navbar">
+<h2>Admin Panel</h2>
+
+<div>
+<a href="admin.html">Admin</a>
+<a href="admin-orders.html">View Orders</a>
+<a href="#" onclick="logout()">Logout</a>
+</div>
+</div>
+
+<div class="admin-container">
+
+<h2>Admin Dashboard</h2>
+
+<div class="product-admin">
+
+<h3>Manage Products</h3>
+
+<input type="text" id="pid" placeholder="Product ID">
+<input type="text" id="pname" placeholder="Product Name">
+<input type="number" id="pprice" placeholder="Price">
+<input type="number" id="pqty" placeholder="Quantity">
+
+<br><br>
+
+<button onclick="addProductAdmin()">Add Product</button>
+<button onclick="updateProductAdmin()">Update Product</button>
+<button onclick="deleteProductAdmin()">Delete Product</button>
+<button onclick="viewProductsAdmin()">View Products</button>
+
+</div>
+
+<div class="admin-buttons">
+
+<button onclick="viewUsers()">View Customers</button>
+<button onclick="viewTransactions()">View Transactions</button>
+<button onclick="highestProduct()">Highest Price Product</button>
+<button onclick="sortProducts()">Sort By Quantity</button>
+
+</div>
+
+
+<div class="search-box">
+<input type="text" id="domain" placeholder="Search by email domain">
+<button onclick="searchDomain()">Search</button>
+</div>
+
+<div id="adminOutput"></div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

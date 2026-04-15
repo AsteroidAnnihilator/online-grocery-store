@@ -1,0 +1,62 @@
+.admin-container{
+width:900px;
+margin:20px auto;
+}
+
+.admin-buttons{
+margin-bottom:20px;
+}
+
+.admin-buttons button{
+margin:5px;
+padding:10px 15px;
+background:#2e7d32;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.search-box{
+margin-bottom:20px;
+}
+
+.search-box input{
+padding:8px;
+width:250px;
+}
+
+.search-box button{
+padding:8px 15px;
+background:#1976d2;
+color:white;
+border:none;
+}
+
+.admin-table{
+width:100%;
+background:white;
+border-collapse:collapse;
+}
+
+.admin-table th,
+.admin-table td{
+border:1px solid #ccc;
+padding:10px;
+text-align:left;
+}
+
+.admin-table th{
+background:#f5f5f5;
+}
+
+.product-admin{
+background:white;
+padding:20px;
+margin-bottom:20px;
+box-shadow:0 0 5px #ccc;
+}
+
+.product-admin input{
+padding:8px;
+margin:5px;
+}

@@ -2,7 +2,10 @@
 <html>
 <head>
 <title>My Profile</title>
+
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/profile.css">
+
 </head>
 
 <body onload="loadProfile()">
@@ -14,33 +17,56 @@
 <a href="home.html">Home</a>
 <a href="profile.html">My Profile</a>
 <a href="cart.html">Cart</a>
-<a href="login.html">Logout</a>
+<a href="#" onclick="logout()">Logout</a>
 </div>
 </div>
 
-<div class="container">
+<div class="profile-container">
 
+<div class="profile-card">
+
+<div class="avatar">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
 <h2 id="profileName"></h2>
+</div>
 
-<div class="card">
+<div class="profile-grid">
 
+<div class="field">
 <label>Name</label>
 <input type="text" id="pname" disabled>
+</div>
 
+<div class="field">
 <label>Email</label>
 <input type="text" id="pemail" disabled>
+</div>
 
+<div class="field">
 <label>Password</label>
+<div class="password-box">
 <input type="password" id="ppassword" disabled>
+<button onclick="togglePassword()">Show</button>
+</div>
+</div>
 
-<label>Address</label>
-<textarea id="paddress" disabled></textarea>
-
+<div class="field">
 <label>Contact</label>
 <input type="text" id="pcontact" disabled>
+</div>
 
-<button onclick="enableEdit()">Update</button>
-<button onclick="saveProfile()">Save</button>
+<div class="field full">
+<label>Address</label>
+<textarea id="paddress" disabled></textarea>
+</div>
+
+</div>
+
+<div class="profile-buttons">
+<button class="update-btn" onclick="enableEdit()">Update</button>
+<button class="save-btn" onclick="saveProfile()">Save</button>
+<button class="delete-btn" onclick="deleteProfile()">Deactivate</button>
+</div>
 
 </div>
 
