@@ -1,0 +1,114 @@
+body {
+    font-family: Arial;
+    background: #f4f6f8;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    margin-top: 80px;
+}
+
+h1 {
+    color: #2e7d32;
+}
+
+.card {
+    width: 350px;
+    margin: auto;
+    background: white;
+    padding: 50px;
+    box-shadow: 0 0 10px #ccc;
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+.error {
+    color: red;
+}
+
+.link {
+    margin-top: 15px;
+}
+
+textarea {
+width: 100%;
+padding: 10px;
+margin: 8px 0 15px 0;
+border: 1px solid #ccc;
+}
+
+.navbar {
+background: #2e7d32;
+color: white;
+padding: 15px;
+display: flex;
+justify-content: space-between;
+}
+
+.navbar a {
+color: white;
+margin-left: 20px;
+text-decoration: none;
+}
+
+.products {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.product-card {
+width: 200px;
+background: white;
+margin: 15px;
+padding: 15px;
+box-shadow: 0 0 5px #ccc;
+text-align: center;
+}
+
+.cart-container{
+display:flex;
+padding:20px;
+}
+
+.cart-left{
+width:70%;
+}
+
+.cart-right{
+width:30%;
+background:white;
+padding:20px;
+box-shadow:0 0 5px #ccc;
+height:200px;
+}
+
+.cart-item{
+background:white;
+padding:10px;
+margin:10px;
+box-shadow:0 0 5px #ccc;
+display:flex;
+justify-content:space-between;
+}
+

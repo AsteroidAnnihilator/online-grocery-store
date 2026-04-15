@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Profile</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="loadProfile()">
+
+<div class="navbar">
+<h2>Online Grocery Store</h2>
+
+<div>
+<a href="home.html">Home</a>
+<a href="profile.html">My Profile</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Logout</a>
+</div>
+</div>
+
+<div class="container">
+
+<h2 id="profileName"></h2>
+
+<div class="card">
+
+<label>Name</label>
+<input type="text" id="pname" disabled>
+
+<label>Email</label>
+<input type="text" id="pemail" disabled>
+
+<label>Password</label>
+<input type="password" id="ppassword" disabled>
+
+<label>Address</label>
+<textarea id="paddress" disabled></textarea>
+
+<label>Contact</label>
+<input type="text" id="pcontact" disabled>
+
+<button onclick="enableEdit()">Update</button>
+<button onclick="saveProfile()">Save</button>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

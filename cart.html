@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="loadCart()">
+
+<div class="navbar">
+<h2>Online Grocery Store</h2>
+
+<div>
+<a href="home.html">Home</a>
+<a href="profile.html">My Profile</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Logout</a>
+</div>
+</div>
+
+<div class="cart-container">
+
+<div class="cart-left">
+<h2>Your Cart</h2>
+<div id="cartItems"></div>
+</div>
+
+<div class="cart-right">
+<h3>Summary</h3>
+<p id="total"></p>
+<button onclick="checkout()">Checkout</button>
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
